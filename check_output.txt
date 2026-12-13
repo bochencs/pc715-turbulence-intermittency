@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 34465169, "objective": 34465169, "objective_lower_bound": 34465169, "improves_record": true, "message": "Certified lower error on the fixed held-out scales"}
